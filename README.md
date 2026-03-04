@@ -1,6 +1,6 @@
 # Arquiteturas de Orquestração em Sistemas Multi-Agente
 
-**Curso Tera — AI Engineering para Sistemas Multi-Agentes**
+**Curso — AI Engineering para Sistemas Multi-Agentes**
 
 **Expert:** Felipe Bossolani
 
